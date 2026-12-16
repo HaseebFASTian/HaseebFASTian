@@ -1,95 +1,60 @@
-# Haseeb Tariq
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/header-mobile.svg">
+  <img src="./assets/header.svg" width="100%" alt="Haseeb Tariq | AI Engineer and Full-Stack Developer">
+</picture>
 
-**Full-stack web developer · UI/UX design · Complete website delivery**
+**[Portfolio](https://haseebtariq.haseeb-tariq7669.workers.dev/)**  ·  [CV (PDF)](https://haseebtariq.haseeb-tariq7669.workers.dev/assets/Haseeb-Tariq-CV.pdf)  ·  [Email me](mailto:haseeb.tariq7669@gmail.com)  ·  [Repositories](https://github.com/HaseebFASTian?tab=repositories)
 
-I am a full-stack developer who handles frontend development, backend systems, API development and integration, and databases. I have managed multiple projects from UI/UX design and development through complete delivery, including business websites, CRM solutions, and web applications.
+I build web applications and the tools teams use to run them. For [My Heart Care Services](https://myheartcareservices.com/), I designed the pages families use to find care and built the staff CRM and blog editor.
 
-I also work with clients on ongoing maintenance after delivery, covering frontend updates, backend improvements, API integrations, database changes, and bug fixes.
+## Selected projects
 
-I have delivered projects on time for clients in the **United States, United Kingdom, Singapore, France, Dubai (UAE), and Saudi Arabia**.
+**[Kanban Task Manager](https://github.com/HaseebFASTian/jira-task-manager)**<br>
+When someone moves a card, [React handles the drop](https://github.com/HaseebFASTian/jira-task-manager/blob/f570e9a9dad30e9fa170e0e5d71a6fc8107ec02f/frontend/src/pages/TaskBoard.jsx#L175-L191), [Express validates the new status](https://github.com/HaseebFASTian/jira-task-manager/blob/f570e9a9dad30e9fa170e0e5d71a6fc8107ec02f/backend/controllers/taskController.js#L182-L222) and [MySQL saves the change](https://github.com/HaseebFASTian/jira-task-manager/blob/f570e9a9dad30e9fa170e0e5d71a6fc8107ec02f/backend/models/Task.js#L140-L154).
 
-**Currently working on 10+ projects under development.**
+**[Farm Fresh](https://fingers-v3-farm-fresh.pages.dev/)** · Technical SEO<br>
+I wrote [automated checks](https://github.com/HaseebFASTian/fingers-v3-farm-fresh/blob/e450942f3b47d672b6fc361eb4e16874569c115d/scripts/check.mjs#L48-L66) for duplicate titles and descriptions, incorrect canonical URLs and [sitemap coverage](https://github.com/HaseebFASTian/fingers-v3-farm-fresh/blob/e450942f3b47d672b6fc361eb4e16874569c115d/scripts/check.mjs#L151-L159) across 33 pages.
 
-Based in **Lahore** · **FAST-NUCES Islamabad graduate** · **Weproms**
+**[Richislac](https://fingers-v3-richislac.pages.dev/)** · Product catalogue<br>
+Visitors can select products and prepare an enquiry by text message. A [Node.js renderer](https://github.com/HaseebFASTian/fingers-v3-richislac/blob/955da2fce9a8607ab279e4cf0c94fc4fe3e1fd52/site/render.mjs#L41-L63) generates a separate HTML page for each product.
 
-[Explore my repositories](https://github.com/HaseebFASTian?tab=repositories) · [Get in touch](mailto:haseeb.tariq7669@gmail.com)
+**[AuraSync for Windows](https://github.com/HaseebFASTian/AuraSync-Downloads/releases/tag/v2.0.0)** · Desktop app<br>
+I built a Windows app that syncs compatible Bluetooth lights with audio playback or the colours on a monitor.
 
----
+<details>
+<summary><strong>Client portfolio</strong> · 7 websites and 8 previews</summary>
 
+### Client websites
 
-**[View my Portfolio & CV](https://haseebtariq.haseeb-tariq7669.workers.dev/)**
-## What I do
+- [My Heart Care Services](https://myheartcareservices.com/) · US home care website, CRM and blog editor
+- [Rasa Catering](https://rasacatering.com.sg/) · Catering menus and event enquiries in Singapore
+- [Emirates EBCS](https://emiratesebcs.com/) · Company formation and business services in Dubai
+- [RH Travel](https://rhtravel.co.uk/Home) · Coach and minibus hire in the UK
+- [Zora Beds](https://zorabeds.co.uk/) · UK bed and mattress storefront
+- [Johnny Goggles](https://johnnygoggles.co.uk/) · Liverpool opticians and appointment booking
+- [Japston Energy](https://japstonenergy.com/) · Solar equipment and installation services in Pakistan
 
-- **UI/UX design:** clear visual hierarchy, intuitive navigation, and polished web interfaces.
-- **Frontend development:** React interfaces, responsive pages, reusable components, and purposeful animations.
-- **Backend & APIs:** server-side development with Node.js, Python, and C++, plus API development and integration.
-- **Databases:** experience working with MySQL and MongoDB, including application integration and data management.
-- **Complete website delivery:** turning client requirements into finished websites and delivering to agreed timelines.
-- **Client maintenance:** ongoing frontend, backend, API, and database support after project delivery.
+### Demos and development previews
 
-## Website portfolio
+- [indoorGreens](https://indoorgreens-website.pages.dev/) · Hydroponics products and programmes
+- [Rasa Foods](https://rasa-foods.pages.dev/) · Food manufacturing and product catalogue
+- [Sammy’s Chicken N Shakes](https://sammay-chicken.pages.dev/) · Restaurant menu and branding
+- TECHNIC GAZ SERVICE · [Service website](https://technic-gaz-service.pages.dev/) and [French redesign in progress](https://technic-gaz-service-v3.pages.dev/#accueil)
+- [Al Nour Memorials](https://al-noor-7ww.pages.dev/) · Memorial design services
+- [Nayyars Solicitors](https://nayyars-solicitors.pages.dev/) · Legal services redesign in React and Vite
+- [SASTI Device Store](https://sastidevicestore.pages.dev/) · Device catalogue and checkout interface
 
-Explore my work through the public websites and frontend demos below. Client source code, CRM administration, and client data remain private.
+</details>
 
-| Project | My work | Visit |
-| --- | --- | --- |
-| **Rasa Catering · Singapore** | Complete A-to-Z website delivery, including UI/UX and development. | [Live website](https://rasacatering.com.sg/) |
-| **Emirates EBCS · Dubai** | Website development and UI/UX work for a business setup and company formation website. | [Live website](https://emiratesebcs.com/) |
-| **My Heart Care Services · USA** | Complete website delivery, CRM development, frontend/UI/UX, and a blog CMS. | [Live website](https://myheartcareservices.com/) |
-| **RH Travel · United Kingdom** | Complete working travel company website, delivered from development through completion. | [Live website](https://rhtravel.co.uk/Home) |
-| **Zora Beds · United Kingdom** | Complete website project, handled through final client delivery. | [Live website](https://zorabeds.co.uk/) |
-| **Johnny Goggles · United Kingdom** | Complete website design and development, delivered to the client. | [Live website](https://johnnygoggles.co.uk/) |
-| **Japston Energy · Pakistan** | Complete solar company website project, independently handled from start to finish. | [Live website](https://japstonenergy.com/) |
-| **indoorGreens · Singapore** | Responsive hydroponics website with product browsing and programme pages. | [Website demo](https://indoorgreens-website.pages.dev/) |
-| **Rasa Foods · Singapore** | Responsive food manufacturer website and product presentation. | [Website demo](https://rasa-foods.pages.dev/) |
-| **Sammy's Chicken N Shakes** | Restaurant website with branded visuals and responsive layouts. | [Website demo](https://sammay-chicken.pages.dev/) |
-| **TECHNIC GAZ SERVICE** | Responsive service website with clear navigation and service presentation. | [Website demo](https://technic-gaz-service.pages.dev/) |
-| **TECHNIC GAZ SERVICE — V3 · France** | **Under development.** French client website; independently handling the entire project, including UI/UX design and development. | [Development preview](https://technic-gaz-service-v3.pages.dev/#accueil) |
-| **Al Nour Memorials** | Memorials business website with a responsive frontend. | [Website demo](https://al-noor-7ww.pages.dev/) |
-| **Nayyars Solicitors** | Legal services website redesign built with React and Vite. | [Website demo](https://nayyars-solicitors.pages.dev/) |
-| **SASTI Device Store** | Online device storefront with product browsing and checkout interfaces. | [Website demo](https://sastidevicestore.pages.dev/) |
+<details>
+<summary><strong>Experience and skills</strong> · AI engineering, full-stack development, SEO, SEM, GEO and AIO</summary>
 
-## Featured public projects
+I work at **Weproms Digital** in Lahore, Pakistan, and graduated from **FAST-NUCES Islamabad**. I’ve delivered projects for clients in the US, UK, Singapore, France, the UAE and Saudi Arabia.
 
-### [Jira-Style Task Manager](https://github.com/HaseebFASTian/jira-task-manager)
+I work in **AI engineering** and take web projects from UI/UX design to deployment and ongoing support. I use React, Astro, JavaScript and Tailwind CSS for interfaces, Node.js, Express and Python for APIs, and MySQL and MongoDB for data storage. I also work with C++.
 
-A full-stack application for organizing projects and tasks through a Kanban workflow.
+My [frontend design template](https://github.com/HaseebFASTian/frontend-design-template) includes GSAP, Lenis and Lottie modules. The [horizontal scroll component](https://github.com/HaseebFASTian/frontend-design-template/blob/0ccd816eb37a31ae7001721c67166989429c553c/src/js/horizontal-scroll.js#L122-L202) works with or without GSAP ScrollTrigger.
 
-- User registration and login with JWT authentication.
-- Project and task management, task assignments, and status updates.
-- React interface backed by an Express API and MySQL database.
-- Repository includes setup instructions, API documentation, and screenshots.
+My search work covers **search engine optimization (SEO)** and **search engine marketing (SEM)**. I also work on **generative engine optimization (GEO)** and **AI optimization (AIO)**.
 
-**Stack:** React · Node.js · Express · MySQL · JavaScript
-
-### [Frontend Design Template](https://github.com/HaseebFASTian/frontend-design-template)
-
-A modular toolkit for building animated, interactive websites.
-
-- Reusable utilities for scrolling, text animation, and mouse interactions.
-- GSAP, Lenis, Lottie, and particle-effect integrations.
-- Tailwind CSS styling with documented examples and configuration.
-
-**Stack:** JavaScript · HTML · CSS · Tailwind CSS · GSAP
-
-## Technologies
-
-| Area | Tools |
-| --- | --- |
-| Frontend | React, JavaScript, HTML, CSS, Tailwind CSS |
-| Backend & languages | Node.js, Express, Python, C++ |
-| Databases | MySQL, MongoDB |
-| APIs & authentication | REST APIs, API integration, JWT, bcrypt |
-| Motion & interaction | GSAP, Lenis, Lottie |
-| Delivery & workflow | Cloudflare Pages, Git, GitHub, npm |
-
-## Development focus
-
-- Responsive interfaces with clear navigation and reusable components.
-- Full-stack workflows that connect the UI, API, and database.
-- Readable documentation that helps others understand and run a project.
-- Continued improvement in accessibility, testing, and performance.
-
-## Connect
-
-For project enquiries and professional conversations: **[haseeb.tariq7669@gmail.com](mailto:haseeb.tariq7669@gmail.com)**.
+</details>
